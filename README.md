@@ -27,6 +27,7 @@
 #### Libraries
 
 - [AdGuard Home Library/CLI](https://github.com/nicholas-fedor/agh-cli)
+- [mp3-decoder](https://github.com/nicholas-fedor/mp3-decoder)
 - [Shoutrrr](https://github.com/nicholas-fedor/shoutrrr)
 - [Speedtest-Go](https://github.com/nicholas-fedor/speedtest-go)
 
