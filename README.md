@@ -17,6 +17,10 @@
 - [EUI-64 Calculator](https://github.com/nicholas-fedor/eui64-calculator)
 - [Outtake](https://github.com/PapagoLabs/outtake)
 
+#### TUI Apps
+
+- [Gofi Terminal Music Player](https://github.com/nicholas-fedor/gofi)
+
 #### CLI Tools
 
 - [Go Binary Remover CLI Tool](https://github.com/nicholas-fedor/go-remove)
