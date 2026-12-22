@@ -7,7 +7,6 @@
 #### Websites
 
 - [My Website](https://github.com/nicholas-fedor/nickfedor.com)
-- [Watchtower Documentation](https://github.com/gowatchtower/watchtower-docs)
 
 #### Docker Services
 
